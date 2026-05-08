@@ -2,3 +2,7 @@
 /DDPM/data/
 /DDPM/model_ckpts/
 /DDPM/save_pic/
+
+/VAE/save_pic/
+/VAE/model_ckpts/
+/VAE/data/

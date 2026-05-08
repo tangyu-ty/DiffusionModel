@@ -8,6 +8,10 @@
 
 3060ti-8g，34min/epoch，6w张MISTIST数据集。
 
+
+- todo
+
+
 - DDIM
 
 - DIT
